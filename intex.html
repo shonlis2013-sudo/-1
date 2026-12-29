@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שאלון בתנ"ך</title>
+    <link rel="shortcut icon" href="images.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- מסך פתיחה -->
+    <div id="introScreen" class="screen">
+        <h1>שאלון בתנ"ך של לאו, שון ואיליי</h1>
+
+        <h2>הוראות השאלון</h2>
+
+        <p>חובה להצתיד בתנ"ך מלא.</p>
+        <p>בחלק מהשאלות תצטרכו להקליד את התשובה.</p>
+        <p>קראו היטב כל שאלה ובחרו את התשובה הנכונה</p>
+
+        <h3>הכניסו את שמכם:</h3>
+
+        <input
+            type="text"
+            id="participantName"
+            placeholder="הקלידו את שמכם"
+        >
+
+        <br><br>
+
+        <button onclick="startQuiz()">התחלת השאלון </button>
+    </div>
+
+
+    <!-- מסך השאלות -->
+    <div id="quizScreen" class="screen" hidden>
+
+        <h1 id="welcomeName"></h1>
+
+        <h2 id="question"></h2>
+
+        <div id="answers"></div>
+
+        <p id="result"></p>
+
+        <button id="nextBtn" onclick="nextQuestion()">
+            לשאלה הבאה
+        </button>
+
+    </div>
+
+
+    <!-- מסך סיום -->
+    <div id="finishScreen" class="screen" hidden>
+
+        <h1 id="finishName"></h1>
+
+        <h3 id="finalScore"></h3>
+
+        <h2>השאלות שענית עליהן נכון:</h2>
+
+        <ul id="correctList"></ul>
+
+        <button onclick="restartQuiz()">
+            חזרה למסך הפתיחה 
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

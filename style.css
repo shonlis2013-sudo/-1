@@ -1,0 +1,60 @@
+
+body {
+    direction: rtl;
+    text-align: center;
+    font-family: Arial;
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI';
+}
+
+.screen {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.screen[hidden] {
+    display: none;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #2878d0;
+    color: white;
+    font-size: 16px;
+    font-family: 'Segoe UI';
+}
+
+button:hover {
+    background-color: #165da8;
+}
+
+#answers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI';
+}
+
+input {
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Segoe UI';
+}
+
+#correctList {
+    text-align: right;
+    line-height: 2;
+    font-family: 'Segoe UI';
+}
+
